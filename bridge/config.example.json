@@ -1,0 +1,9 @@
+{
+  "dashboard_url": "https://example.com/wifiguardian",
+  "sync_token": "YOUR_SYNC_TOKEN",
+  "freebox_app_id": "fr.example.wifiguardian",
+  "freebox_app_token": "YOUR_FREEBOX_APP_TOKEN",
+  "freebox_api_url": "http://mafreebox.freebox.fr",
+  "profile_id": 1,
+  "poll_interval": 15
+}

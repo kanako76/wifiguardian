@@ -1,0 +1,24 @@
+# Secrets
+*_secrets.php
+secrets.php
+.env
+
+# Bridge config (contains tokens)
+bridge/config.json
+.wifiguardian_bridge.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# PHP
+vendor/
